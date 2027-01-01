@@ -9,7 +9,7 @@
 ![Linux](https://img.shields.io/badge/Linux-333333?style=for-the-badge&logo=linux&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square)](https://www.linkedin.com/in/sohaib-ahmed)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square)](https://www.linkedin.com/in/sohaib-ahmed-445b10383)
 [![Email](https://img.shields.io/badge/Email-Contact-D14836?style=flat-square)](mailto:sohaibahmd99@gmail.com)
 
 </div>
