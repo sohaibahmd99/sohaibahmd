@@ -1,24 +1,50 @@
-# Hi, I’m Sohaib Ahmed 👋
-### C++ / Qt Developer · Desktop Application Engineer
+<div align="center">
 
-Software Engineer with **3.5+ years of professional experience** building desktop software with **C++ and Qt**. Currently working on **BitRaser**, a data erasure and diagnostics product suite, at **Stellar Information Technology Pvt. Ltd.**
+# Sohaib Ahmed
+### Qt/C++ Software Engineer
+**Cross-Platform Desktop Applications · Windows · Linux · macOS**
 
-## 🛠️ Technical Skills
-- **Languages:** C++ (C++11/14/17)
-- **C++ Concepts:** OOP, STL, Templates, Smart Pointers, Memory Management, Design Patterns
-- **Qt:** Qt Widgets, Signals & Slots, Model/View, QThread, QML
-- **Concurrency:** Multithreading, Synchronization
-- **Tools:** Qt Creator, CMake, qmake, Git, Debugging
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Qt](https://img.shields.io/badge/Qt-41CD52?style=for-the-badge&logo=qt&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-333333?style=for-the-badge&logo=linux&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-## 💼 Professional Projects
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square)](https://www.linkedin.com/in/sohaib-ahmed)
+[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=flat-square)](mailto:sohaibahmd99@gmail.com)
+
+</div>
+
+---
+
+## About Me
+
+Software Engineer with **3.5+ years of experience** building reliable desktop software in **C++ and Qt**. I work on multithreaded, system-level applications for secure data erasure and hardware diagnostics, with a focus on stability and performance.
+
+## Technical Skills
+
+| Area | Skills |
+|---|---|
+| **Languages** | C++, C, Java, SQL |
+| **Qt** | Widgets, Model/View, Signals & Slots, QThread, QProcess, QSettings |
+| **Core C++** | OOP, STL, Smart Pointers, RAII, Memory Management, Multithreading |
+| **Tools** | Qt Creator, Visual Studio, Xcode, Git |
+| **Practices** | Design Patterns, Agile (Scrum), REST APIs |
+
+## Featured Work
 *Commercial products; source code is private.*
 
-- **[BitRaser Drive Eraser](https://www.bitraser.com/bitraser-drive-eraser.php)**: certified data erasure for drives, PCs, laptops and servers
-- **[BitRaser Hardware Diagnostics](https://www.bitraser.com/bitraser-hardware-diagnostics.php)**: component testing and reports for PCs and laptops
-- **[BitRaser File Eraser](https://www.bitraser.com/bitraser-file-eraser.php)**: permanent erasure of files, folders and app traces
+| Product | Platforms | My Contribution |
+|---|---|---|
+| [**BitRaser File Eraser**](https://www.bitraser.com/bitraser-file-eraser.php) | Windows, macOS | Secure erasure features, Model/View device management, multilingual UI |
+| [**BitRaser Drive Eraser**](https://www.bitraser.com/bitraser-drive-eraser.php) | macOS, Linux | Drive erasure using native utilities, thread-safe workflows |
+| [**Hardware Diagnostic Utility**](https://www.bitraser.com/bitraser-hardware-diagnostics.php) | macOS | CPU, GPU, memory, battery, storage and peripheral diagnostics |
 
-## 🎓 Education
-MCA · BCA
+## Experience
 
-## 📫 Contact
-[LinkedIn](https://www.linkedin.com/in/sohaib-ahmed) · [Email](mailto:sohaibahmd99@gmail.com)
+**Software Engineer**, Stellar Information Technology Pvt. Ltd. · *Apr 2023 – Present*
+**Software Developer**, Worlds Web Solution · *Oct 2022 – Mar 2023*
+
+## Education
+
+**MCA**, Jagan Institute of Management Studies · *2020 – 2022*<br>
+**BCA**, R.C. Institute of Technology · *2017 – 2020*
