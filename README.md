@@ -1,10 +1,14 @@
 # Hi, I’m Sohaib Ahmed 👋
 ### C++ / Qt Developer · Desktop Application Engineer
 
-Software Engineer with about 3 years of professional experience, focused on **C++ and Qt desktop software**. Currently working on **BitRaser** at **Stellar Information Technology Pvt. Ltd.**
+Software Engineer with **3.5+ years of professional experience** building desktop software with **C++ and Qt**. Currently working on **BitRaser**, a data erasure and diagnostics product suite, at **Stellar Information Technology Pvt. Ltd.**
 
-## 🛠️ Skills
-C++ · Qt · Model/View · QThread · Desktop Applications
+## 🛠️ Technical Skills
+- **Languages:** C++ (C++11/14/17)
+- **C++ Concepts:** OOP, STL, Templates, Smart Pointers, Memory Management, Design Patterns
+- **Qt:** Qt Widgets, Signals & Slots, Model/View, QThread, QML
+- **Concurrency:** Multithreading, Synchronization
+- **Tools:** Qt Creator, CMake, qmake, Git, Debugging
 
 ## 💼 Professional Projects
 *Commercial products; source code is private.*
@@ -17,4 +21,4 @@ C++ · Qt · Model/View · QThread · Desktop Applications
 MCA · BCA
 
 ## 📫 Contact
-[LinkedIn](https://www.linkedin.com/in/sohaib-ahmed-445b10383) · [Email](mailto:sohaibahmd99@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/sohaib-ahmed) · [Email](mailto:sohaibahmd99@gmail.com)
