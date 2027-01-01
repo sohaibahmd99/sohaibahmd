@@ -41,8 +41,22 @@ Software Engineer with **3.5+ years of experience** building reliable desktop so
 
 ## Experience
 
-**Software Engineer**, Stellar Information Technology Pvt. Ltd. · *Apr 2023 – Present*
-**Software Developer**, Worlds Web Solution · *Oct 2022 – Mar 2023*
+### Software Engineer · Stellar Information Technology Pvt. Ltd.
+*Apr 2023 – Present · Gurugram*
+
+- Develop and maintain **cross-platform Qt/C++ applications** for Windows, Linux and macOS
+- Design **multithreaded workflows** with QThread to keep the UI responsive during long-running operations
+- Integrate **secure data erasure and hardware diagnostics** using QProcess and native OS utilities
+- Manage application configuration with **QSettings** and resolve platform-specific issues
+- Debug and fix **runtime crashes, memory issues and multithreading defects** to improve stability
+- Work with **QA and product teams** to resolve production issues and deliver enhancements
+
+### Software Developer · Worlds Web Solution
+*Oct 2022 – Mar 2023 · Delhi*
+
+- Refactored **legacy Qt/C++ code** to improve maintainability and performance
+- Moved long-running work to the background with **QThread and QProcess**, eliminating UI blocking
+- Fixed **production issues** while contributing to new features
 
 ## Education
 
